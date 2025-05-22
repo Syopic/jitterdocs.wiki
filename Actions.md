@@ -4,8 +4,6 @@
 <kbd>:1234: Since Jitter 0.6.2.8</kbd>
 </p>
 
-![image](https://github.com/user-attachments/assets/6d8964a4-1487-4d4a-9f66-e9be9ee5369b)
-
 | Param Name| Example | Type | Description|
 |--|--|--|--|
 | Color | ![#a8c0b0](https://placehold.co/15x15/a8c0b0/a8c0b0.png) `#ffa8c0b0`| Color |
@@ -16,7 +14,7 @@
 | NextAction| Unset| Object| Link to the next action
 | Probability| 1.0 | Float  | Probability of operation (0-1)
 
-
+![image](https://github.com/user-attachments/assets/6d8964a4-1487-4d4a-9f66-e9be9ee5369b)
 
 ![addMarkerAction](https://github.com/user-attachments/assets/70db90f9-1b18-4f64-80ac-d0735e0054aa)
 ![addQuest](https://github.com/user-attachments/assets/78a63e27-c646-4a35-9800-5337145f5cd8)
