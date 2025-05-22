@@ -1,2 +1,2 @@
 * [[Introduction]]
-  * [[About Tiled]](#about-tiled)
+  * [About Tiled](#about-tiled)
