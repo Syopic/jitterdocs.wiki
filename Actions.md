@@ -14,11 +14,7 @@
 | NextAction| Unset| Object| Link to the next action
 | Probability| 1.0 | Float  | Probability of operation (0-1)
 
-![image](https://
-
 https://github.com/user-attachments/assets/c747ae21-7c89-474d-96e2-5bf029535335
-
-github.com/user-attachments/assets/6d8964a4-1487-4d4a-9f66-e9be9ee5369b)
 
 
 
