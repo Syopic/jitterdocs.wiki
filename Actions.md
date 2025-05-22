@@ -1,31 +1,16 @@
 ### Add Floating Text ![addFloatingTextAction](https://github.com/user-attachments/assets/1e6f76ef-0449-4f4f-9e74-ca11d960b65d)
-
-_Params_
-Color
-Delay
-Enabled
-Icon
-Label
-NextAction
-Probability
+![image](https://github.com/user-attachments/assets/6d8964a4-1487-4d4a-9f66-e9be9ee5369b)
 
 | Param Name| Example | Type |
 |--|--|--|
 | Color | [#ffa8c0b0]|
-| Delay | 0.0 | Float
-| Enabled| 2 |
-| Icon| 2 |
+| Delay | 0.0 | Float |
+| Enabled| True | Boolean |
+| Icon| _energy.png_ | String |
 | Label| 2 |
 | NextAction| 2 |
 | Probability| 2 |
 
-Color
-Delay
-Enabled
-Icon
-Label
-NextAction
-Probability
 
 
 ![addMarkerAction](https://github.com/user-attachments/assets/70db90f9-1b18-4f64-80ac-d0735e0054aa)
