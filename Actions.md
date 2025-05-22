@@ -1,4 +1,9 @@
-### Add Floating Text ![addFloatingTextAction](https://github.com/user-attachments/assets/1e6f76ef-0449-4f4f-9e74-ca11d960b65d)
+## Add Floating Text ![addFloatingTextAction](https://github.com/user-attachments/assets/1e6f76ef-0449-4f4f-9e74-ca11d960b65d) 
+
+<p align="right">
+<kbd>:1234: Since Jitter 0.6.2.8</kbd>
+</p>
+
 ![image](https://github.com/user-attachments/assets/6d8964a4-1487-4d4a-9f66-e9be9ee5369b)
 
 | Param Name| Example | Type |
