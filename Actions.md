@@ -6,15 +6,15 @@
 
 ![image](https://github.com/user-attachments/assets/6d8964a4-1487-4d4a-9f66-e9be9ee5369b)
 
-| Param Name| Example | Type |
-|--|--|--|
-| Color | [#ffa8c0b0]|
-| Delay | 0.0 | Float |
+| Param Name| Example | Type | Description|
+|--|--|--|--|
+| Color | ![#a8c0b0](https://placehold.co/15x15/a8c0b0/a8c0b0.png) `#ffa8c0b0`| Color |
+| Delay | 0.0 | Float | Delay in seconds
 | Enabled| True | Boolean |
-| Icon| _energy.png_ | String |
-| Label| 2 |
-| NextAction| 2 |
-| Probability| 2 |
+| Icon| _energy.png_ | String | Image relative to the `res/` resource folder
+| Label| +500 | String |
+| NextAction| Unset| Object| Link to the next action
+| Probability| 1.0 | Float  | Probability of operation (0-1)
 
 
 
